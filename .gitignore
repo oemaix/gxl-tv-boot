@@ -1,0 +1,13 @@
+/tmp
+/.fresh
+/result*
+.direnv
+
+/.vscode
+/.devcontainer/host-user
+/.cursor
+/.VSCodeCounter
+
+/firmware/
+/out/
+/uboot/

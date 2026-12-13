@@ -1,0 +1,9 @@
+This repository contains U-Boot 2026.10 and local board changes.
+U-Boot and the applied patch stay under the license in uboot/COPYING,
+GPL-2.0-or-later.
+
+The scripts in scripts/ are GPL-2.0-or-later.
+
+The Amlogic firmware blobs are not stored here. scripts/fetch-blobs.sh
+downloads LibreELEC/amlogic-boot-fip at the pinned commit. Those files
+keep the license of that project. aml_encrypt_gxl is an x86_64 binary.
